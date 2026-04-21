@@ -1,0 +1,19 @@
+# Model weights (too large for git — download separately)
+object_detection/models/frozen_inference_graph.pb
+object_detection/models/*.pb
+*.tar.gz
+*.caffemodel
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ROS build artifacts
+build/
+install/
+log/
+
+# OS
+.DS_Store
+Thumbs.db

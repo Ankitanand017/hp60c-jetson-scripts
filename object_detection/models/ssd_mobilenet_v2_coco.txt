@@ -1,0 +1,1 @@
+/home/ankit/hp60c_ws/src/yahboomcar_visual/detection/ssd_mobilenet_v2_coco.txt
